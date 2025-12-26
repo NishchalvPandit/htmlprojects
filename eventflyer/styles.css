@@ -1,0 +1,142 @@
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #f0f0f0; 
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+
+  }
+  
+  .flyer {
+    width: 794px;      
+    height: 1123px;    
+    background-image: url("holi-image.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+    padding: 40px;
+    box-sizing: border-box;
+    border: 8px solid white;
+  }
+  
+  
+  .container {
+    color: white; 
+    text-align: center;
+  }
+
+  p{
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+    
+  }
+
+  *{
+    text-transform: uppercase;
+  }
+
+  h1{
+    font-size: 80px;
+    color: red;
+  }
+
+  h2{
+    color: black;
+
+  }
+  
+  
+.call{
+    margin-top: 40px;
+    font-size: 30px;
+    font-family: cursive;
+}
+
+.main{
+    margin-top: 10px;
+}
+
+
+.image-row {
+    text-align: center; 
+    margin-top: 50px;
+  }
+  
+  .image-row div {
+    display: inline-block;
+    margin: 10px;
+  }
+  
+  .image-row img {
+    height: 200px;
+    width: auto;
+    border-radius: 12px;
+    border: 2px solid white;
+  }
+
+  .events {
+    text-align: center;
+    margin-top: 20px;
+  }
+  
+  .events p {
+    display: inline;
+    margin: 0 10px;
+    position: relative;
+  }
+  
+  .events p:not(:last-child)::after {
+    content: "|";
+    position: absolute;
+    right: -10px;
+    color: black;
+  }
+  
+  
+
+  .footer {
+    text-align: center;
+    margin-top: 20px;
+    color: white;
+    font-size: 14px;
+    font-weight: normal;
+    padding: 10px;
+    border-radius: 8px;
+  }
+
+  .event-info {
+    text-align: center;
+    margin-top: 10px;
+    margin-bottom: 20px;
+  }
+  
+  .main {
+    font-size: 80px;
+    color: red;
+    margin: 10px 0 5px 0;
+  }
+  
+  .event-date {
+    font-size: 28px;
+    color: black;
+    margin: 0;
+  }
+  
+  .event-time {
+    font-size: 18px;
+    color: #333;
+    margin: 5px 0;
+  }
+  
+  .event-info {
+    background-color: rgba(255, 255, 255, 0.7);
+    padding: 10px 20px;
+    border-radius: 12px;
+    display: inline-block;
+  }
+  

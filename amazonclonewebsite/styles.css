@@ -1,0 +1,384 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    background-color: #0f1111;
+    height: 60px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    flex-wrap: nowrap;
+    gap: 10px;
+    overflow: hidden;
+}
+
+.nav-logo {
+    width: 120px;
+    height: 50px;
+    align-items: center;
+    justify-content: center;
+    padding: 2px;
+    border: 1px solid transparent;
+    border-radius: 2px;
+    transition: border 0.3s ease;
+}
+
+.nav-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.nav-logo:hover {
+    border: 1px solid white;
+}
+
+
+.nav-address {
+    width: 80px;
+    height: 50px;
+    border: 1px solid transparent;
+    border-radius: 2px;
+    transition: border 0.3s ease;
+    gap: 2px;
+
+
+}
+.p1 {
+    color: #cccccc;
+    font-size: 0.75rem;
+    padding-left: 17px;
+    padding-top: 5px;
+}
+
+.p2 {
+    color: white;
+    font-size: 0.95rem;
+    font-weight:bold;
+    text-align: center;
+
+}
+
+.icon {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+
+}
+
+.nav-address:hover {
+    border: 1px solid white;
+}
+
+
+
+.language {
+    width: 120px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    transition: border 0.3s ease;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.sign-in {
+    width: 120px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    transition: border 0.3s ease;
+    flex-direction: column;
+    gap: 2px;
+    color: aliceblue;
+    min-width: 0;
+}
+
+.cart {
+    width: 120px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    transition: border 0.3s ease;
+    margin-left: 10px;
+    overflow: hidden;
+}
+
+
+.language:hover {
+    border: 1px solid white;
+}
+
+.sign-in:hover {
+    border: 1px solid white;
+}
+
+.cart:hover {
+    border: 1px solid white;
+}
+
+
+
+
+select {
+    height: 40px;
+    background-color: #e6e6e6;
+    width: 60px;
+    border-top-left-radius: 3px;
+    border-bottom-left-radius: 3px;
+    border: none;
+
+}
+#search-items:focus,
+select:focus {
+    outline: none;
+    box-shadow: none;
+}
+
+
+#search-items {
+    height: 40px;
+    flex: 1;
+    min-width: 100px;
+    max-width: 700px;
+    border: none;
+    font-size: 0.9rem;
+
+}
+
+
+.search-icon {
+    background-color: rgb(242, 187, 85);
+    background-image: url("");
+    width: 40px;
+    height: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-top-right-radius: 3px;
+    border-bottom-right-radius: 3px;
+    border: none;
+}
+
+.nav-search {
+    display: flex;
+    flex: 1;
+    max-width: 700px;
+    margin: 0 10px;
+    align-items: center;
+    border: 2px solid transparent;
+    border-radius: 3px;
+    transition: border 0.3s ease;
+    overflow: hidden;
+}
+
+.nav-search:hover {
+    border: 2px solid orange;
+}
+
+.language {
+    flex-direction: row;
+    gap: 5px;
+}
+
+.language img {
+    width: 20px;
+}
+
+.language p {
+    color: #e6e6e6;
+}
+
+.hello {
+    color: aliceblue;
+    font-size: 0.75rem;
+}
+
+.acc {
+    font-size: 0.9rem;
+    font-weight: bold;
+    color: white;
+}
+
+.query:hover {
+    border: 1px solid white;
+}
+
+
+  
+
+
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        height: auto;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .nav-search {
+        width: 100%;
+        max-width: none;
+    }
+
+    #search-items {
+        width: 100%;
+    }
+
+    select {
+        height: 40px;
+    }
+
+    .search-icon {
+        height: 40px;
+    }
+
+    .language {
+        align-items: center;
+        flex-direction: row;
+    }
+
+    .sign-in {
+        align-items: center;
+        flex-direction: row;
+    }
+
+    .nav-address {
+        align-items: center;
+        flex-direction: row;
+    }
+}
+
+.bar{
+    text-decoration: none;
+    background-color: #1d233b;
+    display: flex;
+    height: 40px;
+    align-items: center;
+    gap: 40px;
+
+}
+.bar a{
+    color: white;
+    text-decoration: none;
+    font-size: 0.8rem;
+    padding: 10px;
+    font-weight:bold;
+    margin-left: 10px;
+}
+
+.bar a:hover{
+    border:1px solid white;
+}
+
+.bg-image{
+    height: 100vh;
+    width: 100%;
+    background-image: url('https://m.media-amazon.com/images/I/61A-FJoXloL._SX3000_.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: white;
+ 
+
+}
+
+.box1,.box2,.box3{
+    border: 1px solid black;
+    height: 100%;
+    width: 28%;
+    background-color: white;
+}
+
+.boxes{
+    display: flex;
+    justify-content: space-evenly;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 20px;
+    flex-wrap: wrap;
+    width: 70%;
+    gap: 10px;
+    overflow: hidden;
+    margin-top: 300px;
+}
+
+.photos img{
+    width: 50%;
+}
+.header p{
+    color:black;
+    font-weight: bold;
+    text-align: center;
+    border: 1px solid pink;
+    font-size: 20px;
+}
+
+.photos a{
+    display: flex;
+    justify-content: space-evenly;
+    margin-top: 10px;
+
+} 
+
+.photos p{
+    color: grey;
+    text-align: center;
+    font-weight: bold;
+    font-size: 0.7rem;
+    margin-top:3px ;
+
+}
+
+.more{
+    color:#2162A1;
+    text-decoration: none;
+    font-size: 0.8rem;
+    margin-left: 10px;
+    
+}
+
+.more:hover{
+    color: #0f1111;
+}
+
+
+.query {
+    width: 120px;
+    height: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid transparent;
+    border-radius: 3px;
+    transition: border 0.3s ease;
+    flex-direction: column;
+    gap: 2px;
+    color: white;
+}
+
+
+
+
+
+

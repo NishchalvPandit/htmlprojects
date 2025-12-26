@@ -1,0 +1,75 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Body */
+  body {
+    background-color: #f0fff0;
+    font-family: Arial, sans-serif;
+    text-align: center;
+  }
+  
+  /* Container */
+  .todo-container {
+    background-color: #e0f7e9;
+    width: 450px;
+    margin: 100px auto;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+  }
+  
+  /* Header */
+  .todo-container h1 {
+    margin-bottom: 20px;
+    color: #2c6e49;
+  }
+  
+  /* List */
+  .todo-list {
+    list-style: none;
+    padding-left: 0;
+    text-align: left;
+  }
+  
+  .todo-list li {
+    margin-bottom: 25px;
+    font-size: 18px;
+  }
+  
+  /* Checkbox styling */
+  .todo-list input[type="checkbox"] {
+    transform: scale(1.2);
+    margin-right: 10px;
+    cursor: pointer;
+  }
+  
+  /* Link container */
+  .link-wrap {
+    margin-left: 28px;
+    margin-top: 5px;
+  }
+  
+  /* Link */
+  .todo-list a {
+    font-size: 14px;
+    color: #1e90ff;
+    text-decoration: none;
+  }
+  
+  .todo-list a:hover {
+    text-decoration: underline;
+  }
+
+  .todo-list a:visited{
+    text-decoration: black;
+  }
+
+  
+
+
+  
+  

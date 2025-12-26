@@ -1,0 +1,47 @@
+body{
+    background-color:rosybrown;
+    font-family:Arial,sans-serif;
+  }
+  p{
+    margin-top:5px;
+    margin-bottom:5px;
+  
+  }
+  a{
+    text-decoration:none;
+  }
+  a:hover{
+    text-decoration:underline;
+  }
+  
+  .business-card{
+    border:2px solid grey;
+    width:300px;
+    background-color:rgb(240, 200, 204);
+    padding:20px;
+    margin-top:200px;
+    text-align:center;
+    font-size:16px;
+    margin-left:auto;
+    margin-right:auto;
+  }
+  
+  .profile-image{
+    height:100px;
+    max-width:100%;
+    display:block;
+    margin-left:auto;
+    margin-right:auto;
+  
+  
+  }
+  .social-media a{
+    color:rosybrown;
+  }
+  
+  .designation{
+    color:grey;
+  }
+  .company{
+    color:grey;
+  }
